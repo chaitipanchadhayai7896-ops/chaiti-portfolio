@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chaiti | Web Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation (Flexbox) -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#about" class="logo">Chaiti<span>.</span></a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. About / Hero Section -->
+    <section id="about" class="hero-section">
+      <div class="container hero-container">
+        <div class="hero-text">
+          <p class="greeting">Hello, I am</p>
+          <h1>Chaiti</h1>
+          <p class="subtitle">Front-End Web Developer</p>
+          <p class="bio">
+            I design and build clean, responsive, and accessible websites using modern HTML5 and CSS3. Passionate about turning ideas into smooth digital experiences that look great on every screen.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="images/profile.jpg" alt="Half-length professional portrait of Chaiti, Web Developer">
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Skills Section (CSS Grid - 5 Skills) -->
+    <section id="skills" class="section bg-light">
+      <div class="container">
+        <h2 class="section-title">My Skills</h2>
+        <div class="grid-layout">
+          <article class="card skill-card">
+            <h3>HTML5</h3>
+            <p>Semantic structure, accessible markup, and SEO-friendly web layouts.</p>
+          </article>
+          <article class="card skill-card">
+            <h3>CSS3</h3>
+            <p>Flexbox, CSS Grid, responsive media queries, and clean styling.</p>
+          </article>
+          <article class="card skill-card">
+            <h3>JavaScript</h3>
+            <p>DOM manipulation, interactive UI elements, and basic logic.</p>
+          </article>
+          <article class="card skill-card">
+            <h3>Git &amp; GitHub</h3>
+            <p>Version control, branching, collaboration, and GitHub Pages hosting.</p>
+          </article>
+          <article class="card skill-card">
+            <h3>Responsive Design</h3>
+            <p>Mobile-first layouts tested across 360px, 768px, and 1280px screens.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Projects Section (CSS Grid - 2 Projects) -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="grid-layout project-grid">
+          <article class="card project-card">
+            <img src="images/taskflow.svg" alt="TaskFlow App responsive task management web interface preview">
+            <div class="card-body">
+              <h3>TaskFlow App</h3>
+              <p>A clean, mobile-friendly task manager built with semantic HTML and CSS Grid to help users organize daily routines effortlessly.</p>
+              <a href="https://github.com/yourusername/taskflow" target="_blank" rel="noopener noreferrer" class="project-link">View Code &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <img src="images/freshbite.svg" alt="FreshBite Landing Page recipe and food website preview">
+            <div class="card-body">
+              <h3>FreshBite Landing Page</h3>
+              <p>A modern recipe and food blog landing page showcasing Flexbox navigation, high-contrast typography, and fast-loading images.</p>
+              <a href="https://github.com/yourusername/freshbite" target="_blank" rel="noopener noreferrer" class="project-link">View Code &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Contact Section -->
+    <section id="contact" class="section bg-dark">
+      <div class="container contact-container">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="contact-text">
+          Have a project idea or want to collaborate? Feel free to reach out via email or connect on social media.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:chaiti@example.com" class="btn btn-primary">Email Me</a>
+          <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">GitHub</a>
+          <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Chaiti. Built with semantic HTML5 &amp; CSS3.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
